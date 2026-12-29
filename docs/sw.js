@@ -3,7 +3,7 @@
 
    CACHE is stamped with a content hash at build time, so the daily rebuild
    invalidates yesterday's recalls sitting in someone's phone cache. */
-const CACHE = "recall-radar-a52ee2c37ba8";
+const CACHE = "recall-radar-1dc9c060f522";
 
 const ASSETS = [
   "./",
